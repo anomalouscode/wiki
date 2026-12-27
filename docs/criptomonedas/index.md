@@ -114,6 +114,7 @@ Recuerden hacer backup de sus claves privadas.
 - [Bitstamp](https://www.bitstamp.net/)
 - [Trocador.app](https://trocador.app/) ⚡🛡️🥷🏻
 - [Intercambio.app](https://intercambio.app/) ⚡🛡️🥷🏻
+- [AceChange](https://www.acechange.io/) ⚡🛡️🥷🏻
 
 ### Gift Cards
 
